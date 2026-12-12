@@ -18,6 +18,14 @@ These areas are not exhaustive, and the scope of this portfolio will continue to
 
 ## Projects
 
+### PRJ-001 — [Active Directory Threat Emulation & Detection Engineering](active-directory-threat-emulation/README.md)
+
+**Published · Version 1.0 · December 11, 2026**
+
+A controlled Active Directory case study examining detection coverage across five MITRE ATT&CK techniques using Windows event logs, Sysmon, Splunk, and Velociraptor.
+
+[Project documentation](active-directory-threat-emulation/README.md) · [Technical report (PDF)](active-directory-threat-emulation/report/technical-case-study.pdf)
+
 ### 01 — Small Business Cybersecurity Risk Assessment
 
 **Status:** Planned
