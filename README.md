@@ -18,7 +18,7 @@ These areas are not exhaustive, and the scope of this portfolio will continue to
 
 ## Projects
 
-### PRJ-001 — [Active Directory Threat Emulation & Detection Engineering](active-directory-threat-emulation/README.md)
+### 01 — [Active Directory Threat Emulation & Detection Engineering](active-directory-threat-emulation/README.md)
 
 **Published · Version 1.0 · December 11, 2026**
 
@@ -26,7 +26,7 @@ A controlled Active Directory case study examining detection coverage across fiv
 
 [Project documentation](active-directory-threat-emulation/README.md) · [Technical report (PDF)](active-directory-threat-emulation/report/technical-case-study.pdf)
 
-### 01 — Small Business Cybersecurity Risk Assessment
+### 02 — Small Business Cybersecurity Risk Assessment
 
 **Status:** Planned
 
@@ -35,6 +35,18 @@ An evidence-based cybersecurity assessment of a simulated small business environ
 The project will involve building a virtualized environment, evaluating security configurations, collecting technical evidence, identifying potential risks, and developing actionable remediation recommendations.
 
 *Project documentation and deliverables will be added as development progresses.*
+
+### 03 — Security Log Analyzer
+
+**Status:** Planned
+
+A Python utility for parsing security logs, identifying patterns of interest and presenting readable findings for review.
+
+### 04 — Windows Security Auditing
+
+**Status:** Planned
+
+A PowerShell utility for collecting and reviewing Windows endpoint security settings against a defined baseline.
 
 ## Portfolio Objectives
 
