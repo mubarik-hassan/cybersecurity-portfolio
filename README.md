@@ -26,7 +26,7 @@ A controlled Active Directory case study examining detection coverage across fiv
 
 [Project documentation](active-directory-threat-emulation/README.md) · [Technical report (PDF)](active-directory-threat-emulation/report/technical-case-study.pdf)
 
-### 02 — [MH Analytics — Secure Web Analytics & Serverless Architecture](mh-analytics/README.md)
+### 02 — [Secure Web Analytics & Serverless Architecture — MH Analytics](mh-analytics/README.md)
 
 **Published · Version 1.0 · December 13, 2026**
 

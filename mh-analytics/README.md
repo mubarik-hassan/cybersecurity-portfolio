@@ -34,4 +34,4 @@ Session counts approximate browser-tab activity. Referrals can be unavailable or
 - [References](documentation/references.md)
 - [Changelog](CHANGELOG.md)
 
-Mubarik Hassan defined requirements, made design decisions, oversaw implementation and validation, and approved deployment. An AI coding assistant supported implementation, testing, deployment operations and publication preparation. The application source remains private.
+The application source remains private.
