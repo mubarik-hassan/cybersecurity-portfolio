@@ -26,27 +26,31 @@ A controlled Active Directory case study examining detection coverage across fiv
 
 [Project documentation](active-directory-threat-emulation/README.md) · [Technical report (PDF)](active-directory-threat-emulation/report/technical-case-study.pdf)
 
-### 02 — Small Business Cybersecurity Risk Assessment
+### 02 — [MH Analytics — Secure Web Analytics & Serverless Architecture](mh-analytics/README.md)
+
+**Published · Version 1.0 · December 13, 2026**
+
+A production-deployed serverless analytics platform with authenticated reporting, granular engagement analytics and automated data retention.
+
+[Project documentation](mh-analytics/README.md) · [Technical report (PDF)](mh-analytics/report/MH-Analytics-Case-Study.pdf)
+
+### 03 — Small Business Cybersecurity Risk Assessment
 
 **Status:** Planned
 
-An evidence-based cybersecurity assessment of a simulated small business environment using Windows Server, Active Directory, Windows 11, and Ubuntu Linux.
+Assess cybersecurity risks, evaluate existing controls and develop prioritized remediation recommendations for a simulated small business environment.
 
-The project will involve building a virtualized environment, evaluating security configurations, collecting technical evidence, identifying potential risks, and developing actionable remediation recommendations.
-
-*Project documentation and deliverables will be added as development progresses.*
-
-### 03 — Security Log Analyzer
+### 04 — Security Log Analyzer
 
 **Status:** Planned
 
-A Python utility for parsing security logs, identifying patterns of interest and presenting readable findings for review.
+Develop a Python-based tool for analyzing security logs and identifying potentially suspicious activity.
 
-### 04 — Windows Security Auditing
+### 05 — Windows Security Auditing
 
 **Status:** Planned
 
-A PowerShell utility for collecting and reviewing Windows endpoint security settings against a defined baseline.
+Develop a PowerShell-based solution for auditing Windows security configurations and identifying potential weaknesses.
 
 ## Portfolio Objectives
 
